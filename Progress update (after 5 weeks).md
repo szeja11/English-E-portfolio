@@ -9,3 +9,4 @@ Regularly speaking during classes and practical exercises gave me the practice I
 Now, I feel much more confident and comfortable jumping into conversations on different topics. 
 Words come to me more naturally, I hesitate less, and it is much easier to bring back the more advanced vocabulary I already knew.
 However, I see plenty of room for improvement as I keep working toward my goal.
+
